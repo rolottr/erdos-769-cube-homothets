@@ -1,0 +1,8 @@
+{
+  "script": "verify.py",
+  "script_sha256": "69717d0e9c85f19a148b73776223b52881d4a86aac1b7959b8cb1b90a79e05af",
+  "constants": {
+    "limit": "4096",
+    "degree": "10"
+  }
+}

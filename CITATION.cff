@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its proofs or computations."
+title: "Erdős #769 — Partial results on the growth of the cube dissection cutoff"
+type: software
+authors:
+  - family-names: Martini
+    given-names: Nicolas Fernando
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+date-released: 2026-12-30
+license: Apache-2.0
